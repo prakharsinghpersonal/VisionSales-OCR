@@ -1,0 +1,1 @@
+# VisionSales-OCR\n\n**VisionSales: Autonomous OCR Pipeline - Deep learning-based optical character recognition (OCR) pipeline using TensorFlow and Tesseract.**\n\n## Tech Stack\n- Python\n- TensorFlow\n- Tesseract\n- OpenCV\n- Airflow\n

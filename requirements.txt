@@ -1,0 +1,5 @@
+tensorflow
+pytesseract
+opencv-python
+apache-airflow
+pandas
